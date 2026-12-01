@@ -1,6 +1,6 @@
 /* =========================================
  FOODIEHUB
- Online Food Ordering Website - JavaScript
+ Onlinedering Website - JavaScript
  ========================================= */
 /* 1. GET HTML ELEMENTS */
 const menuToggle = document.getElementById("menuToggle");
